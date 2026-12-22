@@ -14,11 +14,11 @@ compatibility/default_parent_skeleton_in_mesh_instance_3d=true
 
 [application]
 
-config/name="trijam-338-secret-room"
+config/name="Room of Secrets"
 config/tags=PackedStringArray("2d", "gamejam", "puzzle")
 run/main_scene="uid://b4skrl5efvmv0"
-config/features=PackedStringArray("4.6", "Forward Plus")
-config/icon="res://icon.svg"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="uid://b0ww4ce1k2xiy"
 
 [display]
 
